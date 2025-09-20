@@ -1,0 +1,7 @@
+
+git init 
+git add .
+git commit -m "Trajetto" 
+git branch -M main 
+git remote add origin https://github.com/laminegueye22-art/Trajetto.git
+ git push -u origin main
